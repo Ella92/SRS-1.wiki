@@ -1,4 +1,4 @@
-1. Introduktion Hej Hej!
+1. Introduktion
 1.1. Syfte
 This subsection should
 a) Delineate the purpose of the SRS;
